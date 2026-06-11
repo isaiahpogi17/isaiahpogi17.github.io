@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaiah Vincent Alindada | Software Engineer Portfolio</title>
+    <!-- Custom Meta Tags for SEO -->
+    <meta name="description"
+        content="Professional software engineering portfolio of Isaiah Vincent Alindada. High-performance web applications, intelligent automation systems, and computer vision integrations.">
+    <meta name="keywords"
+        content="Isaiah Vincent Alindada, Software Engineer, Next.js 14, Automation, n8n, Computer Vision, PLM, Sprout Solutions">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient background glows -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- HEADER / NAVIGATION -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span>&lt;</span>Isaiah<span>.Dev /&gt;</span>
+            </a>
+
+            <nav id="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#readme-builder" class="nav-link">README Builder</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Switcher -->
+                <button class="theme-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <!-- Moon Icon (Dark Mode active) -->
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12.3 22h-.1c-5.5 0-10-4.5-10-10 0-4.8 3.5-8.9 8.2-9.8.5-.1 1 .2 1.2.7.2.5 0 1.1-.4 1.4-2.8 1.9-4.2 5.3-3.6 8.7.6 3.4 3.4 6 6.8 6.4 1 .1 2-.1 2.9-.6.4-.3 1-.2 1.3.2.3.4.3 1 0 1.4-1.7 2.3-4.4 3.6-7.3 3.6z" />
+                    </svg>
+                    <!-- Sun Icon (Light Mode active) -->
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <path
+                            d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.01c.39-.39.39-1.03 0-1.41s-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z" />
+                    </svg>
+                </button>
+                <!-- Hamburger Menu for Mobile -->
+                <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-subtitle">Welcome to my professional space</span>
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text" id="dev-name">Isaiah Vincent Alindada</span>
+                </h1>
+                <div class="hero-typewriter">
+                    I'm a <span id="typewriter-text"></span><span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description" id="dev-bio-short">
+                    A dedicated software engineer focusing on building high-performance web applications, architecting
+                    intelligent automation systems, and solving complex system bottlenecks.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/isaiahpogi17" target="_blank" class="social-icon" id="github-link"
+                        aria-label="GitHub">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/isaiah-alindada/" target="_blank" class="social-icon"
+                        id="linkedin-link" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                    <a href="mailto:alindada.isaiah17@gmail.com" class="social-icon" id="email-link" aria-label="Email">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="avatar-wrapper">
+                    <!-- Custom generated avatar illustration -->
+                    <img src="avatar.png" alt="Isaiah Vincent Alindada Avatar" class="avatar-img" id="avatar-image">
+                </div>
+                <!-- Floating elements for dynamic style -->
+                <div class="floating-badge fb-1 glass-card">
+                    <span style="color: var(--color-primary);">⚡</span> Fast Coder
+                </div>
+                <div class="floating-badge fb-2 glass-card">
+                    <span style="color: var(--color-secondary);">⚙️</span> Full-Stack / Automation
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know my professional background, philosophy, and drive.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-card stat-item"
+                    style="padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; gap: 1rem; height: 100%;">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700;">My Mission</h3>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;" id="dev-mission">
+                        To build highly scalable, reliable, and user-centric software systems that bridge the gap
+                        between complex backend architectures and sleek modern user interfaces. I strive to write
+                        elegant, maintainable code, optimize runtime environments, and integrate workflow automation to
+                        solve complex engineering challenges.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700;">Who I Am</h3>
+                    <p style="color: var(--text-secondary);" id="dev-bio-long">
+                        I am a Software Engineering student at Pamantasan ng Lungsod ng Maynila with a deep passion for
+                        full-stack architecture, computer vision integration, and performance optimization. My
+                        experience ranges from building modern frontend applications using Next.js 14 to engineering
+                        low-level automation workflows and system-level integrations. Having worked in corporate
+                        environments handling delivery management infrastructure, I understand the importance of strict
+                        code quality, reliable APIs, agile practices, and collaborative engineering. Beyond software, I
+                        am a professional esports player for NBA 2K who competes in international competitions,
+                        harnessing critical teamwork and the ability to perform under high pressure.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Expertise</h2>
+                <p class="section-subtitle">A comprehensive breakdown of technologies and tools I work with daily.</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skills-tabs">
+                    <button class="skills-tab active" data-tab="all">All Skills</button>
+                    <button class="skills-tab" data-tab="frontend">Frontend</button>
+                    <button class="skills-tab" data-tab="backend">Backend & Automation</button>
+                    <button class="skills-tab" data-tab="devops">DevOps & Tools</button>
+                </div>
+
+                <div class="skills-grid" id="skills-display-grid">
+                    <!-- Frontend Card -->
+                    <div class="glass-card skills-category-card" data-category="frontend">
+                        <h3 class="category-title">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
+                            </svg>
+                            Frontend Development
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-tag">Next.js 14 (App Router)</div>
+                            <div class="skill-tag">React.js</div>
+                            <div class="skill-tag">TypeScript</div>
+                            <div class="skill-tag">JavaScript (ES6+)</div>
+                            <div class="skill-tag">TailwindCSS</div>
+                            <div class="skill-tag">HTML5</div>
+                            <div class="skill-tag">CSS3</div>
+                            <div class="skill-tag">Responsive UI/UX Design</div>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Automation Card -->
+                    <div class="glass-card skills-category-card" data-category="backend">
+                        <h3 class="category-title">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M20 13H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h16c.55 0 1-.45 1-1v-6c0-.55-.45-1-1-1zM4 11h16c.55 0 1-.45 1-1V4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1z" />
+                            </svg>
+                            Backend & Automation Engineering
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-tag">C#</div>
+                            <div class="skill-tag">Python</div>
+                            <div class="skill-tag">Node.js</div>
+                            <div class="skill-tag">RESTful APIs</div>
+                            <div class="skill-tag">YOLOv8 (Computer Vision)</div>
+                            <div class="skill-tag">n8n Workflow Automation</div>
+                            <div class="skill-tag">Webhooks</div>
+                            <div class="skill-tag">Logic Agent Integration</div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps Card -->
+                    <div class="glass-card skills-category-card" data-category="devops">
+                        <h3 class="category-title">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" />
+                            </svg>
+                            Infrastructure & Tools
+                        </h3>
+                        <div class="skill-list">
+                            <div class="skill-tag">Git & GitHub</div>
+                            <div class="skill-tag">Google Cloud Console</div>
+                            <div class="skill-tag">Service Account Management</div>
+                            <div class="skill-tag">API Key Management</div>
+                            <div class="skill-tag">Cursor Pro</div>
+                            <div class="skill-tag">Windows/Linux Environments</div>
+                            <div class="skill-tag">Bash & Batch Scripting</div>
+                            <div class="skill-tag">Arduino/IoT Integration</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE / TIMELINE -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Journey</h2>
+                <p class="section-subtitle">A timeline of my professional work history and educational background.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">2026 - Present</span>
+                        <h3 class="timeline-title">Delivery Manager Intern</h3>
+                        <h4 class="timeline-company">Sprout Solutions</h4>
+                        <p class="timeline-desc" style="margin-bottom: 0.5rem;">
+                            • Collaborated within the delivery management team to optimize software release tracking and
+                            operational metrics.
+                        </p>
+                        <p class="timeline-desc" style="margin-bottom: 0.5rem;">
+                            • Designed and engineered internal automation tools and logic agents to streamline data
+                            pipeline parsing and dashboard metrics.
+                        </p>
+                        <p class="timeline-desc">
+                            • Participated in agile standups, code reviews, and technical tracking to ensure seamless
+                            software delivery workflows.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card timeline-card">
+                        <span class="timeline-date">2022 - 2026 (Expected)</span>
+                        <h3 class="timeline-title">B.S. in Information Technology (Software Engineering Focus)</h3>
+                        <h4 class="timeline-company">Pamantasan ng Lungsod ng Maynila (PLM)</h4>
+                        <p class="timeline-desc" style="margin-bottom: 0.5rem;">
+                            • Specialized in software systems, data structures, and computer vision research.
+                        </p>
+                        <p class="timeline-desc">
+                            • Served as Technical Lead for multiple research initiatives, managing GitHub repositories,
+                            system integration testing, and software-hardware cross-communication.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A handpicked collection of applications showcasing my engineering
+                    capabilities.</p>
+            </div>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Fullstack & Web</button>
+                <button class="filter-btn" data-filter="automation">Automation & Systems</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="glass-card project-card" data-category="automation">
+                    <div class="project-image-container">
+                        <div
+                            style="width:100%; height:100%; background: linear-gradient(135deg, #1e1b4b, #312e81); display:flex; align-items:center; justify-content:center; color:#818cf8; font-weight:bold; font-size:1.1rem; padding: 1.5rem; text-align: center;">
+                            Delivery Manager Agent
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com" target="_blank" class="project-icon-link"
+                                aria-label="GitHub Repo">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Delivery Manager Agent</h3>
+                        <p class="project-desc">An intelligent automation agent built to streamline and optimize
+                            software delivery tracking. Powered by Ollama AI as its core decision-making brain, it
+                            integrates seamlessly with Jira webhooks via n8n workflows to monitor ticket status,
+                            automating real-time chat updates, replies, and notifications on communication channels.</p>
+                        <button class="btn btn-secondary btn-sm" id="dmagent-trigger-btn"
+                            style="padding: 0.45rem 1rem; font-size: 0.85rem; margin-bottom: 1.25rem; align-self: flex-start; gap: 0.4rem; border-color: var(--color-secondary); color: var(--color-secondary);">
+                            <span>📷</span> View Agent UI Preview
+                        </button>
+                        <div class="project-tags">
+                            <span class="project-tag">Ollama AI</span>
+                            <span class="project-tag">Jira API</span>
+                            <span class="project-tag">n8n</span>
+                            <span class="project-tag">Workflow Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card project-card" data-category="web">
+                    <div class="project-image-container">
+                        <div
+                            style="width:100%; height:100%; background: linear-gradient(135deg, #064e3b, #065f46); display:flex; align-items:center; justify-content:center; color:#34d399; font-weight:bold; font-size:1.1rem; padding: 1.5rem; text-align: center;">
+                            AutoSOS
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/isaiahpogi17/AUTOSOS" target="_blank" class="project-icon-link"
+                                aria-label="GitHub Repo">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AutoSOS</h3>
+                        <p class="project-desc">An intelligent Android application developed for vehicle diagnostics.
+                            Features a custom pipeline integrating a YOLOv8 computer vision model for edge-device object
+                            recognition alongside an AI-assisted conversational agent to parse system error logs and
+                            guide users through technical resolutions.</p>
+                        <button class="btn btn-secondary btn-sm" id="autosos-trigger-btn"
+                            style="padding: 0.45rem 1rem; font-size: 0.85rem; margin-bottom: 1.25rem; align-self: flex-start; gap: 0.4rem; border-color: var(--color-secondary); color: var(--color-secondary);">
+                            <span>📷</span> View UI Layout Preview
+                        </button>
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">YOLOv8</span>
+                            <span class="project-tag">Android Studio</span>
+                            <span class="project-tag">AI Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-card project-card" data-category="automation">
+                    <div class="project-image-container">
+                        <div
+                            style="width:100%; height:100%; background: linear-gradient(135deg, #311042, #4c1d95); display:flex; align-items:center; justify-content:center; color:#c084fc; font-weight:bold; font-size:1.1rem; padding: 1.5rem; text-align: center;">
+                            HydroSent
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/isaiahpogi17/hydrosent" target="_blank"
+                                class="project-icon-link" aria-label="GitHub Repo">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HydroSent</h3>
+                        <p class="project-desc">A floating trash collector system engineered with ESP32 and Arduino
+                            microcontrollers. Integrates a custom YOLOv8 computer vision model to detect, track, and
+                            collect surface debris in bodies of water in real-time.</p>
+                        <button class="btn btn-primary btn-sm" id="hydrosent-trigger-btn"
+                            style="padding: 0.45rem 1rem; font-size: 0.85rem; margin-bottom: 1.25rem; align-self: flex-start; gap: 0.4rem; background: var(--gradient-secondary); border: none; box-shadow: var(--shadow-sm);">
+                            <span>🎥</span> Play Demo Video
+                        </button>
+                        <div class="project-tags">
+                            <span class="project-tag">ESP32</span>
+                            <span class="project-tag">Arduino</span>
+                            <span class="project-tag">YOLOv8</span>
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Computer Vision</span>
+                            <span class="project-tag">Hardware Interface</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass-card project-card" data-category="automation">
+                    <div class="project-image-container">
+                        <div
+                            style="width:100%; height:100%; background: linear-gradient(135deg, #0f172a, #1e293b); display:flex; align-items:center; justify-content:center; color:#38bdf8; font-weight:bold; font-size:1.1rem; padding: 1.5rem; text-align: center;">
+                            Library Agentic System
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/isaiahpogi17/LAS" target="_blank" class="project-icon-link"
+                                aria-label="GitHub Repo">
+                                <svg viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Library Agentic System</h3>
+                        <p class="project-desc">A CLI-based multi-agent application built on Claude Code. Four
+                            specialized AI agents (Orchestrator, Semantic Librarian, Space Manager, Digital Resource
+                            Navigator, Maintenance & Inventory) collaborate through a shared SQLite database to handle
+                            library bookings, inventory overdue checks, and research resources queries.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Python 3.9+</span>
+                            <span class="project-tag">Claude Code CLI</span>
+                            <span class="project-tag">SQLite</span>
+                            <span class="project-tag">AI Multi-Agents</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GITHUB PROFILE README BUILDER -->
+    <section id="readme-builder" class="readme-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">GitHub README Builder</h2>
+                <p class="section-subtitle">Dynamically generate a professional README.md for your main GitHub profile.
+                </p>
+            </div>
+
+            <div class="readme-builder-container">
+                <!-- Inputs Form -->
+                <div class="glass-card readme-form">
+                    <h3
+                        style="font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <span>✍️</span> Customize Profile Details
+                    </h3>
+
+                    <div class="form-group">
+                        <label for="readme-name">Full Name</label>
+                        <input type="text" id="readme-name" value="Isaiah Vincent Alindada">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="readme-title">Role / Title</label>
+                        <input type="text" id="readme-title" value="Software Engineer | Full-Stack & Automation">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="readme-desc">Short Bio</label>
+                        <textarea id="readme-desc"
+                            rows="3">Crafting high-performance web applications, optimizing systems, and building intelligent developer tools.</textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="readme-github">GitHub Username</label>
+                        <input type="text" id="readme-github" value="isaiahpogi17">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="readme-skills">Core Tech Stack (Comma Separated)</label>
+                        <input type="text" id="readme-skills"
+                            value="Next.js 14, C#, Python, TypeScript, n8n, Google Cloud">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="readme-theme">Stats Theme</label>
+                        <select id="readme-theme">
+                            <option value="tokyonight">Tokyo Night</option>
+                            <option value="radical">Radical</option>
+                            <option value="neon">Neon</option>
+                            <option value="dracula">Dracula</option>
+                            <option value="material-palenight">Material Palenight</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Live Preview / Code Output -->
+                <div class="readme-output">
+                    <div class="readme-tabs">
+                        <button class="readme-tab active" data-panel="preview">Live Preview</button>
+                        <button class="readme-tab" data-panel="code">Markdown Code</button>
+                    </div>
+
+                    <!-- Visual Live Preview Panel -->
+                    <div class="readme-panel active" id="panel-preview">
+                        <div class="preview-wrapper">
+                            <div class="preview-content" id="readme-visual-preview">
+                                <!-- Generated visually via JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Markdown Code Panel -->
+                    <div class="readme-panel" id="panel-code">
+                        <div class="code-wrapper">
+                            <button class="btn-copy" id="btn-copy-code">
+                                <svg style="width: 14px; height: 14px; fill: currentColor;" viewBox="0 0 24 24">
+                                    <path
+                                        d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" />
+                                </svg>
+                                Copy Code
+                            </button>
+                            <pre><code id="readme-code-block"></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Have a project in mind, an opportunity, or just want to chat? Reach out!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <!-- Location Card -->
+                    <div class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p id="contact-location">Manila, Philippines</p>
+                        </div>
+                    </div>
+
+                    <!-- Email Card -->
+                    <div class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email Address</h4>
+                            <a href="mailto:alindada.isaiah17@gmail.com"
+                                id="contact-email">alindada.isaiah17@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <!-- GitHub Card -->
+                    <div class="glass-card contact-card">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4>GitHub Profile</h4>
+                            <a href="https://github.com/isaiahpogi17" target="_blank"
+                                id="contact-github">github.com/isaiahpogi17</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="glass-card contact-form">
+                    <h3
+                        style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">
+                        Send a Message</h3>
+
+                    <form id="contact-form-el">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" required placeholder="Project Inquiry">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required placeholder="Hi, I'd like to collaborate..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send
+                            Message ➔</button>
+                    </form>
+                    <div id="form-status" class="form-status"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <a href="#" class="back-to-top" aria-label="Back to Top">
+                <svg viewBox="0 0 24 24">
+                    <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
+                </svg>
+            </a>
+            <p class="footer-text">© <span id="current-year"></span> Isaiah Vincent Alindada. Created with Passion &
+                Precision.</p>
+        </div>
+    </footer>
+
+    <!-- SCREENSHOTS LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="lightbox-modal">
+        <div class="lightbox-content glass-card">
+            <button class="lightbox-close" id="lightbox-close-btn" aria-label="Close Lightbox">&times;</button>
+            <h3 id="lightbox-title"
+                style="font-family: var(--font-heading); margin-bottom: 1.5rem; text-align: center; color: var(--color-secondary); font-size: 1.5rem; font-weight: 700;">
+                AutoSOS App Layout Preview</h3>
+            <div class="lightbox-slides-container">
+                <div class="lightbox-slide active">
+                    <img id="lightbox-img-1" src="autosos-ui-1.png" alt="AutoSOS Mechanic Finder and Booking UI">
+                </div>
+                <div class="lightbox-slide">
+                    <img id="lightbox-img-2" src="autosos-ui-2.png"
+                        alt="AutoSOS Service request details and actions UI">
+                </div>
+                <div class="lightbox-slide">
+                    <img id="lightbox-img-3" src="autosos-ui-3.png"
+                        alt="AutoSOS Facial Recognition Payment verification UI">
+                </div>
+            </div>
+            <div class="lightbox-nav">
+                <button class="lightbox-nav-btn" id="lightbox-prev-btn">&#10094; Prev</button>
+                <span id="lightbox-counter">1 / 3</span>
+                <button class="lightbox-nav-btn" id="lightbox-next-btn">Next &#10095;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HYDROSERT VIDEO MODAL -->
+    <div id="video-modal" class="lightbox-modal">
+        <div class="lightbox-content glass-card" style="max-width: 800px; border-color: var(--color-primary);">
+            <button class="lightbox-close" id="video-close-btn" aria-label="Close Video">&times;</button>
+            <h3
+                style="font-family: var(--font-heading); margin-bottom: 1.5rem; text-align: center; color: var(--color-primary); font-size: 1.5rem; font-weight: 700;">
+                HydroSent System Demo</h3>
+            <div
+                style="width: 100%; border-radius: 12px; overflow: hidden; border: 1px solid var(--card-border); background: #000; display: flex; justify-content: center; align-items: center; box-shadow: var(--shadow-md);">
+                <video id="demo-video-player" controls muted
+                    style="max-width: 100%; max-height: 480px; width: 100%; display: block;">
+                    <source src="demoforhs.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
